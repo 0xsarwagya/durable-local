@@ -435,7 +435,7 @@ export async function openSlot<T extends DurableValue>(
         assertDurableValue(validated, "open", key);
         value = validated;
         revision = envelope.revision;
-        emit({ revision, source: notice.source });
+        emit({ revision, source: "external" });
       } catch {
         /* invalid state from another tab — ignore quietly */
       }
