@@ -8,7 +8,7 @@
     "type": "git",
     "url": "git+https://github.com/0xsarwagya/durable-local.git"
   },
-  "homepage": "https://oss.sarwagya.wtf/durable-local",
+  "homepage": "https://sarwagya.wtf/open-source/durable-local",
   "keywords": [
     "persistence",
     "indexeddb",

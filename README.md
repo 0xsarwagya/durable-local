@@ -74,8 +74,8 @@ Source: [github.com/0xsarwagya/local](https://github.com/0xsarwagya/local)
 
 ## Docs and demo
 
-- Docs: https://oss.sarwagya.wtf/durable-local/docs
-- Demo: https://oss.sarwagya.wtf/durable-local/demo
+- Docs: https://sarwagya.wtf/open-source/durable-local/docs
+- Demo: https://sarwagya.wtf/open-source/durable-local/demo
 
 ## License
 
